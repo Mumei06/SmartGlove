@@ -1,8 +1,0 @@
-paho-mqtt>=1.6
-numpy
-pandas
-scikit-learn
-joblib
-streamlit
-python-dotenv
-matplotlib

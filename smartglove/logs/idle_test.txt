@@ -1,3 +1,0 @@
-2026-12-12 14:55 Dry-run 0.04 h: 0 lan kich hoat nham -> 0.00 lan/gio
-2026-12-13 15:54 Dry-run 0.46 h: 7 lan kich hoat nham -> 15.20 lan/gio
-2026-12-13 16:40 Dry-run 0.62 h: 2 lan kich hoat nham -> 3.21 lan/gio
